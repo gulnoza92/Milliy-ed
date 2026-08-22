@@ -1,0 +1,2 @@
+# Milliy-ed
+Talim platformasi
